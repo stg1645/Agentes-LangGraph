@@ -16,3 +16,7 @@ __pycache__/
 
 # Archivos de SO
 .DS_Store
+
+# Sensibles y no proyecto
+cookies.txt
+*.md
