@@ -1,0 +1,9 @@
+from typing import TypedDict, list
+from langgraph.graph import stateGraph,END
+
+#STATE (MEMORIA)
+class calculadoraState(typedDict):
+	numero_actual: int
+	operaciones: list[str]
+#NODOS
+

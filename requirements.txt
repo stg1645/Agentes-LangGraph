@@ -1,0 +1,40 @@
+fastapi
+uvicorn[standard]
+langchain
+langchain_openai
+langgraph
+python-dotenv	
+langgraph-checkpoint-postgres
+psycopg-pool
+psycopg[binary]
+rich
+langchain-postgres
+langchain-text-splitters
+# Procesamiento de archivos
+pypdf
+python-docx
+polars
+fastexcel
+python-multipart
+httpx
+requests
+# AWS
+boto3
+langchain-aws
+# YouTube / Video Download
+pytubefix==6.0.0
+youtube-transcript-api==0.6.2
+yt-dlp
+# Alibaba Cloud DashScope (Qwen)
+dashscope
+# Google AI (Imagen 3, Gemini) - SDK moderno 2026
+google-genai>=0.1.0
+# Procesamiento de imágenes y PDFs
+Pillow>=10.0.0
+# HTML a PDF (Generación de carousels profesionales con WeasyPrint)
+WeasyPrint>=60.0
+Jinja2>=3.1.0
+#DEPENDENCIAS BINACE
+aiohttp>=3.9.0
+pytz>=2024.1
+beautifulsoup4>=4.12.0
